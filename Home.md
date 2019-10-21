@@ -8,7 +8,7 @@ Here you will find some tutorials on setting up the project and (ideally) find s
 
 ### How-Tos:
 
-Prerequisites
+[Prerequisites](https://github.com/deniz-toprak/cpp_klink_elective/wiki/Prerequisites)
 
 Getting Started (Visual Studio 2017 / 2019)
 
