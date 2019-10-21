@@ -6,6 +6,9 @@ Here you will find some tutorials on setting up the project and (ideally) find s
 
 Some useful pages to get started:
 
-Get Started
+Needed Libraries
+Getting Started (Visual Studio 2017 / 2019)
+Initial Project Set Up
 
-Add link here @deniz-toprak
+Project Documentation:
+Project Status 18.10.19
