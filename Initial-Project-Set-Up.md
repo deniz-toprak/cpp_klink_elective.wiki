@@ -21,5 +21,5 @@ After opening the Properties under 'Common Properties/User Macros' you need to a
 * **SFMLLibDir**: The value should represent the path to the 'lib' folder in the SFML library
 * **SFMLIncludeDir**: The value should represent the path to the 'include' folder in the SFML library
 
-The .dll 
-__.dll section__
+
+The dynamic link library (**.dll**) located in [SFMLEngine Directory] (https://github.com/deniz-toprak/cpp_klink_elective/tree/master/cpp_klink_elective/SFMLEngine) are taken from [SFML](https://www.sfml-dev.org/). Those files underlie [SFML License](https://www.sfml-dev.org/license.php).
